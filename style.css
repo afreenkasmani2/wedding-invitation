@@ -431,4 +431,7 @@ main {
     opacity: 0;
   }
 }
-
+/* Keep the welcome artwork at its original size */
+.door-stage.is-opening .welcome-underlay {
+  animation: welcome-reveal 2.8s ease-out both !important;
+}
