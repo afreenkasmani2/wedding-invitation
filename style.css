@@ -435,3 +435,18 @@ main {
 .door-stage.is-opening .welcome-underlay {
   animation: welcome-reveal 2.8s ease-out both !important;
 }
+/* Welcome reveal: blur only, absolutely no zoom */
+.door-stage.is-opening .welcome-underlay {
+  animation: welcome-reveal-still 2.8s ease-out both !important;
+}
+
+@keyframes welcome-reveal-still {
+  from {
+    filter: blur(7px) brightness(.94);
+    transform: scale(1);
+  }
+  to {
+    filter: blur(0) brightness(1);
+    transform: scale(1);
+  }
+}
