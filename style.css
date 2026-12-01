@@ -391,3 +391,44 @@ main {
   }
 }
 
+/* Quiet luxury: welcome artwork reveal */
+.door-stage.is-opening .welcome-underlay {
+  animation: welcome-reveal 2.8s ease-out both;
+}
+
+/* One broad, diffused champagne light sweep */
+.door-stage.is-opening::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  pointer-events: none;
+  background: linear-gradient(
+    105deg,
+    transparent 25%,
+    rgba(255, 239, 207, 0.025) 38%,
+    rgba(255, 239, 207, 0.13) 50%,
+    rgba(255, 239, 207, 0.025) 62%,
+    transparent 75%
+  );
+  background-size: 220% 100%;
+  background-position: 130% 0;
+  animation: champagne-sweep 4.8s ease-in-out 1.2s 1 both;
+}
+
+@keyframes champagne-sweep {
+  from {
+    background-position: 130% 0;
+  }
+  to {
+    background-position: -130% 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .door-stage.is-opening::before {
+    animation: none;
+    opacity: 0;
+  }
+}
+
