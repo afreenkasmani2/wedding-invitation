@@ -452,3 +452,259 @@ main {
     transform: scale(1);
   }
 }
+
+/* =========================================
+   AFREEN & IRFAN — NEW LAYERED OPENING
+   ========================================= */
+
+/* Keep all artwork aligned to one full canvas */
+#opening .door-stage {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: #101b3e;
+  perspective: 1800px;
+}
+
+/* Navy background and satin drape */
+#opening .opening-backdrop {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  transition: opacity 2s ease-in-out;
+}
+
+#opening .opening-backdrop img {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: fill;
+  pointer-events: none;
+}
+
+#opening .opening-backdrop img:first-child {
+  z-index: 0;
+}
+
+#opening .opening-backdrop img:last-child {
+  z-index: 1;
+}
+
+/* Welcome artwork sits underneath the doors */
+#opening .welcome-underlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+  transform: none !important;
+}
+
+/* Two independent door panels */
+#opening .door-panel {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 50%;
+  height: 100%;
+  overflow: hidden;
+  background: none !important;
+  background-image: none !important;
+  transform-style: preserve-3d;
+  backface-visibility: hidden;
+}
+
+#opening .door-panel img {
+  position: absolute;
+  top: 0;
+  display: block;
+  width: 200%;
+  height: 100%;
+  max-width: none;
+  object-fit: fill;
+  pointer-events: none;
+  backface-visibility: hidden;
+}
+
+#opening .door-left {
+  left: 0;
+  transform-origin: left center;
+}
+
+#opening .door-left img {
+  left: 0;
+}
+
+#opening .door-right {
+  right: 0;
+  transform-origin: right center;
+}
+
+#opening .door-right img {
+  right: 0;
+}
+
+/* Gold upper corner artwork */
+#opening .opening-top-corners {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: fill;
+  pointer-events: none;
+  transition: opacity 1.8s ease-in-out;
+}
+
+/* Ribbon, wax seal, glitter and tap artwork */
+#opening .opening-ribbon,
+#opening .wax-seal-overlay,
+#opening .seal-glitter,
+#opening .opening-tap-art {
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: fill;
+  pointer-events: none;
+  transition:
+    opacity 1.25s ease-in-out,
+    transform 1.8s ease-in-out;
+}
+
+#opening .opening-ribbon {
+  z-index: 4;
+}
+
+#opening .wax-seal-overlay {
+  z-index: 5;
+}
+
+#opening .seal-glitter {
+  z-index: 6;
+}
+
+#opening .opening-tap-art {
+  z-index: 4;
+}
+
+/* Keep the invisible button over the seal */
+#opening .opening-action {
+  z-index: 8;
+  left: 38.5%;
+  top: 44%;
+  width: 23%;
+  height: 14%;
+}
+
+/* Gentle seal response when tapped */
+#opening .door-stage.seal-pressed .wax-seal-overlay {
+  filter: brightness(1.18)
+    drop-shadow(0 0 16px rgba(255, 221, 150, 0.85));
+}
+
+/* One continuous reveal: decorations dissolve as doors open */
+#opening .door-stage.is-opening .opening-backdrop,
+#opening .door-stage.is-opening .opening-top-corners {
+  opacity: 0;
+}
+
+#opening .door-stage.is-opening .opening-ribbon {
+  opacity: 0;
+  transform: translateY(2%) scaleX(0.96);
+}
+
+#opening .door-stage.is-opening .wax-seal-overlay,
+#opening .door-stage.is-opening .seal-glitter {
+  opacity: 0;
+  transform: scale(0.88);
+}
+
+#opening .door-stage.is-opening .opening-tap-art {
+  opacity: 0;
+  transform: translateY(2%);
+}
+
+/* Keep the welcome artwork completely still */
+#opening .door-stage.is-opening .welcome-underlay {
+  transform: none !important;
+}
+
+/* Preserve accessibility for reduced-motion settings */
+@media (prefers-reduced-motion: reduce) {
+  #opening .opening-backdrop,
+  #opening .opening-top-corners,
+  #opening .opening-ribbon,
+  #opening .wax-seal-overlay,
+  #opening .seal-glitter,
+  #opening .opening-tap-art {
+    transition-duration: 0.01ms;
+  }
+}
+
+/* FINAL OPENING TRANSITION — seamless handoff to welcome page */
+
+/* Small decorations dissolve first */
+#opening .door-stage.is-opening .opening-ribbon,
+#opening .door-stage.is-opening .wax-seal-overlay,
+#opening .door-stage.is-opening .seal-glitter,
+#opening .door-stage.is-opening .opening-tap-art {
+  opacity: 0 !important;
+  transition: opacity 0.7s ease 0.2s, transform 0.7s ease 0.2s !important;
+  pointer-events: none;
+}
+
+/* Keep the doors visible while they complete their swing */
+#opening .door-panel {
+  transition: opacity 1.2s ease 5s !important;
+}
+
+#opening .door-stage.is-opening .door-panel {
+  opacity: 0;
+}
+
+/* Dissolve the navy background and upper decorations */
+#opening .opening-backdrop,
+#opening .opening-top-corners {
+  opacity: 1;
+  transition: opacity 1.2s ease 5s !important;
+}
+
+#opening .door-stage.is-opening .opening-backdrop,
+#opening .door-stage.is-opening .opening-top-corners {
+  opacity: 0;
+}
+
+/* The existing welcome artwork becomes the seamless final surface */
+#opening,
+#opening .door-stage {
+  transition: background-color 1.2s ease 5s;
+}
+
+#opening .door-stage.is-opening,
+#opening.door-stage-is-opening {
+  background-color: var(--ivory);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #opening .opening-backdrop,
+  #opening .opening-top-corners,
+  #opening .door-panel,
+  #opening .door-stage.is-opening .opening-ribbon,
+  #opening .door-stage.is-opening .wax-seal-overlay,
+  #opening .door-stage.is-opening .seal-glitter,
+  #opening .door-stage.is-opening .opening-tap-art {
+    transition-duration: 0.01ms !important;
+    transition-delay: 0ms !important;
+  }
+}
