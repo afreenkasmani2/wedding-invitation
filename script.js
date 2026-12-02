@@ -37,13 +37,8 @@ if (doorStage && openDoorsButton) {
     openDoorsButton.disabled = true;
     openDoorsButton.setAttribute("aria-label", "Opening the wedding invitation");
 
-    // First: acknowledge the tap with a warm glow on the A&I seal.
-    doorStage.classList.add("seal-pressed");
-
-    // Then: fade the seal overlay as the two door leaves begin to swing.
-    window.setTimeout(() => {
-      doorStage.classList.add("is-opening");
-    }, 1000);
+   // Open the original split-image doors immediately on tap.
+doorStage.classList.add("is-opening");
 
     // Unlock the rest of the invitation after the door transition completes.
     window.setTimeout(() => {
