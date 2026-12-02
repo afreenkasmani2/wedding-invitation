@@ -21,16 +21,55 @@
   </header>
 
   <main>
-    <section class="art-section opening" id="opening" aria-label="Opening invitation doors">
-      <div class="door-stage" id="doorStage">
-        <div class="petal-layer" id="petalLayer" aria-hidden="true"></div>
-  <img class="welcome-underlay" src="assets/02-welcome.png" alt="Afreen and Irfan are saying Qubool Hai">
-        <div class="door-panel door-left" aria-hidden="true"></div>
-        <div class="door-panel door-right" aria-hidden="true"></div>
-        <img class="wax-seal-overlay" id="waxSeal" src="assets/wax-seal-isolated.png" alt="" aria-hidden="true">
-        <button class="opening-action" id="openDoors" type="button" aria-label="Tap the A and I wax seal to open the invitation"></button>
-      </div>
-    </section>
+   <section class="art-section opening" id="opening" aria-label="Opening invitation doors">
+  <div class="door-stage" id="doorStage">
+
+    <!-- Background layers -->
+    <div class="opening-backdrop">
+      <img src="assets/navy-background.png" alt="">
+      <img src="assets/navy-drape.png" alt="">
+    </div>
+
+    <!-- Existing welcome artwork, revealed when doors open -->
+    <img
+      class="welcome-underlay"
+      src="assets/02-welcome.png"
+      alt="Afreen and Irfan are saying Qubool Hai"
+    >
+
+    <!-- Petals remain unchanged -->
+    <div class="petal-layer" id="petalLayer" aria-hidden="true"></div>
+
+    <!-- Decorative upper corners -->
+    <img class="opening-top-corners" src="assets/top-corners.png" alt="">
+
+    <!-- Independently animated door panels -->
+    <div class="door-panel door-left">
+      <img src="assets/left-door.png" alt="">
+    </div>
+
+    <div class="door-panel door-right">
+      <img src="assets/right-door.png" alt="">
+    </div>
+
+    <!-- Ribbon and wax seal -->
+    <img class="opening-ribbon" src="assets/ribbon.png" alt="">
+    <img class="wax-seal-overlay" src="assets/seal.png" alt="" aria-hidden="true">
+    <img class="seal-glitter" src="assets/seal-glitter.png" alt="" aria-hidden="true">
+
+    <!-- Tap instruction artwork -->
+    <img class="opening-tap-art" src="assets/tap-to-open.png" alt="Tap to open">
+
+    <!-- Invisible interactive area retained for existing JavaScript -->
+    <button
+      class="opening-action"
+      id="openDoors"
+      type="button"
+      aria-label="Tap the A and I wax seal to open the invitation"
+    ></button>
+
+  </div>
+</section>
 
     <section class="art-section" id="invitation" aria-label="Wedding invitation">
       <img src="assets/03-invitation.png" alt="Wedding invitation from Mr. Mushtaq Alimohammed Kasmani and Mrs. Jabin Mushtaq Kasmani for the Nikah and wedding reception of Afreen with Irfan">
