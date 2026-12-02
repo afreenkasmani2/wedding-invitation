@@ -822,13 +822,14 @@ main {
 
 /* Doors swing outward from the centre */
 #opening .door-stage.is-opening .door-left {
-  transform: rotateY(-112deg);
+    transform: perspective(1800px) rotateY(-110deg);
+    transform-origin: 100% 50%;
 }
 
 #opening .door-stage.is-opening .door-right {
-  transform: rotateY(112deg);
+    transform: perspective(1800px) rotateY(110deg);
+    transform-origin: 0 50%;
 }
-
 /* Ribbon, seal and sparkle artwork */
 #opening .opening-ribbon,
 #opening .wax-seal-overlay,
