@@ -670,7 +670,7 @@ main {
 }
 
 #opening .door-stage.is-opening .door-panel {
-  opacity: 0;
+  opacity: 1;
 }
 
 /* Dissolve the navy background and upper decorations */
