@@ -43,7 +43,7 @@ if (doorStage && openDoorsButton) {
     // Then: fade the seal overlay as the two door leaves begin to swing.
     window.setTimeout(() => {
       doorStage.classList.add("is-opening");
-    }, 650);
+    }, 1000);
 
     // Unlock the rest of the invitation after the door transition completes.
     window.setTimeout(() => {
