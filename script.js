@@ -1,10 +1,21 @@
 const revealButton = document.getElementById("revealDate");
 const dateCard = document.getElementById("dateCard");
-if (revealButton && dateCard) {
+const dateSection = document.getElementById("date");
+
+if (revealButton && dateCard && dateSection) {
   revealButton.addEventListener("click", () => {
-    dateCard.hidden = false;
-    revealButton.setAttribute("aria-label", "Wedding date revealed: 2nd January 2027");
-  });
+    if (!dateCard.hidden) return;
+
+    dateSection.classList.add("is-revealing");
+
+    window.setTimeout(() => {
+      dateCard.hidden = false;
+      revealButton.setAttribute(
+        "aria-label",
+        "Wedding date revealed: 2nd January 2027"
+      );
+    }, 450);
+  }, { once: true });
 }
 
 const doorStage = document.getElementById("doorStage");
