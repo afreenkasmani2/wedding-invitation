@@ -969,3 +969,48 @@ main {
   white-space: nowrap;
   font-size: clamp(1.8rem, 6vw, 4.3rem);
 }
+
+/* DATE REVEAL — desktop proportions */
+@media (min-width: 601px) {
+  .date-scene {
+    padding: 4vh 4% 5vh;
+  }
+
+  .date-heading {
+    margin-bottom: 1.5vh;
+  }
+
+  .date-kicker {
+    font-size: clamp(1rem, 1.8vw, 1.4rem);
+  }
+
+  .date-heading h2 {
+    font-size: clamp(2rem, 4vw, 3.2rem);
+    white-space: nowrap;
+  }
+
+  .date-instruction {
+    font-size: clamp(1.2rem, 2.4vw, 2rem);
+    margin: .4em 0;
+  }
+
+  .date-caption {
+    font-size: .8rem;
+  }
+
+  .date-envelope {
+    width: min(70%, 420px);
+  }
+
+  .date-ribbon-top {
+    top: 2%;
+    right: -14%;
+    width: 30%;
+  }
+
+  .date-ribbon-bottom {
+    bottom: 2%;
+    left: -14%;
+    width: 30%;
+  }
+}
