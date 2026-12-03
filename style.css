@@ -923,3 +923,49 @@ main {
   left: 50%;
   transform: translate(-50%, -50%);
 }
+
+/* DATE REVEAL — decorative layout */
+.date-scene {
+  isolation: isolate;
+}
+
+.date-decoration {
+  position: absolute;
+  display: block;
+  height: auto;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.date-lace-top {
+  top: 1%;
+  left: 0;
+  width: 34%;
+}
+
+.date-lace-bottom {
+  bottom: 1%;
+  right: 0;
+  width: 34%;
+}
+
+.date-ribbon-top {
+  top: 15%;
+  right: -2%;
+  width: 38%;
+}
+
+.date-ribbon-bottom {
+  bottom: 13%;
+  left: -2%;
+  width: 38%;
+}
+
+.date-envelope {
+  z-index: 1;
+}
+
+.date-heading h2 {
+  white-space: nowrap;
+  font-size: clamp(1.8rem, 6vw, 4.3rem);
+}
