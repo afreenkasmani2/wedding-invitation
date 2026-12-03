@@ -74,40 +74,29 @@
     </section>
 
     
+
 <section class="art-section date-section" id="date" aria-label="The Day Our Forever Begins">
-  <div class="date-scene">
-    
-<img class="date-decoration date-lace-top" src="assets/date-lace-top.png" alt="">
-<img class="date-decoration date-lace-bottom" src="assets/date-lace-bottom.png" alt="">
-<img class="date-decoration date-ribbon-top" src="assets/date-blue-ribbon-top.png" alt="">
-<img class="date-decoration date-ribbon-bottom" src="assets/date-blue-ribbon-bottom.png" alt="">
+  <div class="date-flat">
+    <img
+      class="date-flat-image"
+      src="assets/04-date-reveal.png"
+      alt="The Day Our Forever Begins — tap the envelope to reveal our wedding date"
+    >
 
-    <div class="date-heading">
-      <p class="date-kicker">The Day Our</p>
-      <h2>Forever Begins</h2>
-      <p class="date-instruction">Tap to Reveal</p>
-      <p class="date-caption">OUR WEDDING DATE</p>
+    <button
+      class="date-tap"
+      id="revealDate"
+      type="button"
+      aria-label="Tap the envelope to reveal the wedding date"
+    ></button>
+
+    <div class="date-card" id="dateCard" hidden aria-live="polite">
+      <span>OUR WEDDING DATE</span>
+      <strong>2nd January 2027</strong>
     </div>
-
-    <div class="date-envelope" id="dateEnvelope">
-      <img class="date-envelope-base" src="assets/date-envelope-base.png" alt="Ivory envelope">
-
-      <img class="date-envelope-flap" id="dateEnvelopeFlap"
-        src="assets/date-envelope-flap-seal.png" alt="Envelope flap with navy wax seal">
-
-      <img class="date-finger" src="assets/date-finger-tap.png" alt="Tap here">
-
-      <div class="date-card" id="dateCard" hidden aria-live="polite">
-        <span>OUR WEDDING DATE</span>
-        <strong>2nd January 2027</strong>
-      </div>
-
-      <button class="date-action" id="revealDate" type="button"
-        aria-label="Tap the envelope to reveal the wedding date"></button>
-    </div>
-
   </div>
 </section>
+
 
     <section class="art-section" id="nikah" aria-label="Nikah ceremony">
       <img src="assets/05-nikah.png" alt="The Nikah Ceremony, 2nd January 2027 at 11:00 AM, Shakrullah Shah Baba Dargah, J.P. Road, Versova">
