@@ -1014,3 +1014,19 @@ main {
     width: 30%;
   }
 }
+
+/* Match date page dimensions to the other invitation pages */
+.date-flat {
+  position: relative;
+  width: 100%;
+  max-width: 820px;
+  margin: 0 auto;
+}
+
+.date-flat-image {
+  display: block;
+  width: 100%;
+  max-width: 820px;
+  height: auto;
+  object-fit: contain;
+}
