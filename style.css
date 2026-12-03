@@ -950,15 +950,15 @@ main {
 }
 
 .date-ribbon-top {
-  top: 4%;
-  right: -12%;
-  width: 58%;
+  top: 1%;
+  right: -10%;
+  width: 42%;
 }
 
 .date-ribbon-bottom {
-  bottom: 4%;
-  left: -12%;
-  width: 58%;
+  bottom: 1%;
+  left: -10%;
+  width: 42%;
 }
 
 .date-envelope {
