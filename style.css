@@ -900,3 +900,26 @@ main {
     animation: none;
   }
 }
+
+/* Date envelope alignment refinements */
+.date-envelope {
+  overflow: visible;
+}
+
+.date-envelope-base {
+  z-index: 1;
+}
+
+.date-envelope-flap {
+  z-index: 4;
+  top: -1.5%;
+  transform-origin: 50% 0%;
+}
+
+.date-finger {
+  z-index: 6;
+  width: 15%;
+  top: 39%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
