@@ -1,22 +1,25 @@
+
 const revealButton = document.getElementById("revealDate");
 const dateCard = document.getElementById("dateCard");
-const dateSection = document.getElementById("date");
+const dateEnvelope = document.getElementById("dateEnvelope");
 
-if (revealButton && dateCard && dateSection) {
+if (revealButton && dateCard && dateEnvelope) {
   revealButton.addEventListener("click", () => {
-    if (!dateCard.hidden) return;
+    if (dateEnvelope.classList.contains("is-open")) return;
 
-    dateSection.classList.add("is-revealing");
+    dateEnvelope.classList.add("is-open");
 
+    // Let the envelope flap lift before the date card emerges.
     window.setTimeout(() => {
       dateCard.hidden = false;
       revealButton.setAttribute(
         "aria-label",
         "Wedding date revealed: 2nd January 2027"
       );
-    }, 450);
+    }, 650);
   }, { once: true });
 }
+
 
 const doorStage = document.getElementById("doorStage");
 const petalLayer = document.getElementById("petalLayer");
