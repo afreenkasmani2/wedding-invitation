@@ -1030,3 +1030,21 @@ main {
   height: auto;
   object-fit: contain;
 }
+
+/* Clickable envelope area */
+.date-flat {
+  position: relative;
+}
+
+.date-tap {
+  position: absolute;
+  left: 17%;
+  top: 49%;
+  width: 66%;
+  height: 27%;
+  z-index: 5;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  cursor: pointer;
+}
