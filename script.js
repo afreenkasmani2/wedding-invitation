@@ -1,24 +1,24 @@
 
+
 const revealButton = document.getElementById("revealDate");
 const dateCard = document.getElementById("dateCard");
-const dateEnvelope = document.getElementById("dateEnvelope");
+const dateFlat = document.querySelector(".date-flat");
 
-if (revealButton && dateCard && dateEnvelope) {
+if (revealButton && dateCard && dateFlat) {
   revealButton.addEventListener("click", () => {
-    if (dateEnvelope.classList.contains("is-open")) return;
+    if (dateFlat.classList.contains("is-revealed")) return;
 
-    dateEnvelope.classList.add("is-open");
+    dateFlat.classList.add("is-revealed");
 
-    // Let the envelope flap lift before the date card emerges.
-    window.setTimeout(() => {
-      dateCard.hidden = false;
-      revealButton.setAttribute(
-        "aria-label",
-        "Wedding date revealed: 2nd January 2027"
-      );
-    }, 650);
+    dateCard.hidden = false;
+
+    revealButton.setAttribute(
+      "aria-label",
+      "Wedding date revealed: 2nd January 2027"
+    );
   }, { once: true });
 }
+
 
 
 const doorStage = document.getElementById("doorStage");
