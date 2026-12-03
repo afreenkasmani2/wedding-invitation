@@ -662,3 +662,36 @@ main {
 .site-top {
   display: none !important;
 }
+
+
+
+/* Date reveal: gentle envelope response */
+.date-section > img {
+  transition: filter 0.55s ease;
+}
+
+.date-section.is-revealing > img {
+  filter: brightness(1.07);
+}
+
+/* Wedding date appears elegantly */
+.date-card:not([hidden]) {
+  animation: date-card-reveal 0.85s ease-out both;
+}
+
+@keyframes date-card-reveal {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -44%) scale(0.94);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .date-card:not([hidden]) {
+    animation: none;
+  }
+}
