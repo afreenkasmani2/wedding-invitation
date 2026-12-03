@@ -245,7 +245,7 @@ main {
   content: "";
   position: absolute;
   inset: 0;
-  background: #101e38;
+  background: transparent;
   z-index: 2;
   pointer-events: none;
   transition: opacity 1.4s ease;
