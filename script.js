@@ -1,23 +1,26 @@
 
 
+
 const revealButton = document.getElementById("revealDate");
 const dateCard = document.getElementById("dateCard");
-const dateFlat = document.querySelector(".date-flat");
+const dateEnvelope = document.getElementById("dateEnvelope");
 
-if (revealButton && dateCard && dateFlat) {
+if (revealButton && dateCard && dateEnvelope) {
   revealButton.addEventListener("click", () => {
-    if (dateFlat.classList.contains("is-revealed")) return;
+    if (dateEnvelope.classList.contains("is-open")) return;
 
-    dateFlat.classList.add("is-revealed");
+    dateEnvelope.classList.add("is-open");
 
-    dateCard.hidden = false;
-
-    revealButton.setAttribute(
-      "aria-label",
-      "Wedding date revealed: 2nd January 2027"
-    );
+    window.setTimeout(() => {
+      dateCard.hidden = false;
+      revealButton.setAttribute(
+        "aria-label",
+        "Wedding date revealed: 2nd January 2027"
+      );
+    }, 850);
   }, { once: true });
 }
+
 
 
 
@@ -58,6 +61,6 @@ doorStage.classList.add("is-opening");
     window.setTimeout(() => {
       document.body.classList.remove("invitation-locked");
       document.body.classList.add("invitation-unlocked");
-    }, 6450);
+    }, 5700);
   }, { once: true });
 }
