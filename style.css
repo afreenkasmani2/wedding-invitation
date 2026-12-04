@@ -1565,3 +1565,12 @@ body.scroll-cue-visible #opening .scroll-cue {
 body.scroll-cue-visible #opening .scroll-cue-arrow {
   animation: scroll-cue-bounce 1.6s ease-in-out 0s infinite !important;
 }
+/* Precisely centre the scroll cue */
+#opening .scroll-cue {
+  left: 0 !important;
+  right: 0 !important;
+  width: 100% !important;
+  align-items: center;
+  text-align: center;
+  transform: none !important;
+}
