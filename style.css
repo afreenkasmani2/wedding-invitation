@@ -72,7 +72,7 @@ main { width:100%; }
 body.invitation-locked { overflow:hidden; height:100svh; }
 body.invitation-locked .site-top { display:none; }
 body.invitation-locked main > section:not(#opening) {
-  display: flex;
+  display: none !important;
 }
 body.invitation-unlocked .site-top { display:flex; }
 .date-section { display:flex; }
@@ -1383,4 +1383,56 @@ main {
 /* FIX: Let the navy drape and glitter background show */
 #opening .door-stage::before {
   background: transparent !important;
+}
+
+/* =====================================
+   FULL-SCREEN OPENING PAGE
+   ===================================== */
+
+/* Keep all other pages hidden until doors open */
+body.invitation-locked main > section:not(#opening) {
+    display: none !important;
+}
+
+/* Ivory background around the opening artwork */
+html,
+body {
+    background: #f7eee1;
+}
+
+#opening {
+    width: 100%;
+    height: 100svh;
+    min-height: 100svh;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f7eee1;
+}
+
+/* Laptop: opening artwork fills the screen vertically */
+#opening .door-stage {
+    height: 100svh;
+    width: calc(100svh * 941 / 1672);
+    max-width: 100vw;
+    aspect-ratio: 941 / 1672;
+    flex: none;
+}
+
+/* Phone: fill the screen vertically */
+@media (max-width: 600px) {
+    #opening {
+        height: 100dvh;
+        min-height: 100dvh;
+    }
+
+    #opening .door-stage {
+        height: 100dvh;
+        width: max(100vw, calc(100dvh * 941 / 1672));
+        max-width: none;
+        aspect-ratio: auto;
+    }
 }
