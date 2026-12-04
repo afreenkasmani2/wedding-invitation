@@ -1362,3 +1362,20 @@ main {
 #dateCard:not([hidden]) {
     display: flex !important;
 }
+
+/* FINAL MICRO-ADJUSTMENT — DATE ALIGNMENT */
+
+#dateCard:not([hidden]) {
+    padding-top: 38px !important;
+    gap: 0.55rem !important;
+    box-sizing: border-box !important;
+}
+
+/* Preserve the cursive font */
+#dateCard strong {
+    font-family: "Great Vibes", cursive !important;
+    font-size: clamp(1.8rem, 4.5vw, 2.7rem) !important;
+    font-weight: 400 !important;
+    line-height: 1.2 !important;
+    text-align: center !important;
+}
