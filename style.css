@@ -1527,3 +1527,22 @@ body.invitation-unlocked #opening .scroll-cue-arrow {
 .door-stage.is-opening .flower {
   animation: petal-drift var(--duration) var(--delay) ease-in infinite;
 }
+/* Scroll cue: earlier appearance and solid navy */
+#opening .scroll-cue {
+  color: #101e38;
+  text-shadow: none;
+  font-weight: 600;
+}
+
+body.invitation-unlocked #opening .scroll-cue {
+  animation: scroll-cue-appear .7s ease .15s forwards;
+}
+
+#opening .scroll-cue-arrow {
+  color: #101e38;
+  text-shadow: none;
+}
+
+body.invitation-unlocked #opening .scroll-cue-arrow {
+  animation: scroll-cue-bounce 1.6s ease-in-out .8s infinite;
+}
