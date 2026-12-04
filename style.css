@@ -1019,22 +1019,19 @@ main {
 .date-flat {
   position: relative;
   width: 100%;
-  max-width: 820px;
+  max-width: none;
   margin: 0 auto;
 }
 
 .date-flat-image {
   display: block;
   width: 100%;
-  max-width: 820px;
+  max-width: none;
   height: auto;
   object-fit: contain;
 }
 
-/* Clickable envelope area */
-.date-flat {
-  position: relative;
-}
+
 
 .date-tap {
   position: absolute;
