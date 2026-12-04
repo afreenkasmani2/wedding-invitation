@@ -1233,6 +1233,7 @@ main {
   cursor: pointer;
 }
 /* FINAL DATE REVEAL DESIGN */
+/* FINAL DATE REVEAL DESIGN */
 .date-card {
   position: absolute;
   left: 26%;
@@ -1240,6 +1241,7 @@ main {
   width: 48%;
   height: 13%;
   min-height: 0;
+  margin: 0;
   padding: 0;
   transform: none;
   display: flex;
@@ -1260,7 +1262,7 @@ main {
 .date-card span {
   font-family: Georgia, serif;
   font-size: clamp(0.45rem, 1.4vw, 0.75rem);
-  letter-spacing: 0.16em;
+  letter-spacing: 0.12em;
   color: #80652e;
 }
 
@@ -1273,13 +1275,21 @@ main {
   text-shadow: none;
 }
 
-/* Finger icon before the date is revealed */
+/* Navy finger-tap icon */
 .date-tap::before {
-  content: "👆";
-  display: block;
-  font-size: clamp(1.5rem, 5vw, 2.4rem);
-  line-height: 1;
-  transition: opacity 0.35s ease;
+  content: "";
+  position: absolute;
+  width: 25%;
+  height: 65%;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  background-image: url("assets/navy-tap-icon.webp");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+  opacity: 1;
+  transition: opacity 0.4s ease;
 }
 
 .date-tap.revealed::before {
