@@ -1436,3 +1436,59 @@ body {
         aspect-ratio: auto;
     }
 }
+/* Scroll cue after the invitation doors open */
+#opening .scroll-cue {
+  position: absolute;
+  left: 50%;
+  bottom: clamp(20px, 4vh, 38px);
+  z-index: 9;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  color: #fff4df;
+  font-family: Georgia, serif;
+  font-size: 14px;
+  letter-spacing: 0.16em;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.55);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  white-space: nowrap;
+}
+
+body.invitation-unlocked #opening .scroll-cue {
+  visibility: visible;
+  animation: scroll-cue-appear 0.7s ease 1s forwards;
+}
+
+@keyframes scroll-cue-appear {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 8px);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+}
+
+#opening .scroll-cue-arrow {
+  display: block;
+  font-family: Arial, sans-serif;
+  font-size: 25px;
+  line-height: 1;
+}
+
+body.invitation-unlocked #opening .scroll-cue-arrow {
+  animation: scroll-cue-bounce 1.6s ease-in-out 1.7s infinite;
+}
+
+@keyframes scroll-cue-bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(7px);
+  }
+}
