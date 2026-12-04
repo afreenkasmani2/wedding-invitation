@@ -1379,3 +1379,8 @@ main {
     line-height: 1.2 !important;
     text-align: center !important;
 }
+
+/* FIX: Let the navy drape and glitter background show */
+#opening .door-stage::before {
+  background: transparent !important;
+}
