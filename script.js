@@ -61,6 +61,6 @@ doorStage.classList.add("is-opening");
     window.setTimeout(() => {
       document.body.classList.remove("invitation-locked");
       document.body.classList.add("invitation-unlocked");
-    }, 6450);
+    }, 5700);
   }, { once: true });
 }
