@@ -1099,12 +1099,10 @@ main {
 
 .date-envelope {
   position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
   z-index: 5;
-  width: min(68%, 560px);
-  aspect-ratio: 1.5 / 1;
-  left: 50%;
-  top: 68%;
-  transform: translate(-50%, -50%);
   perspective: 1200px;
   isolation: isolate;
   overflow: visible;
@@ -1113,7 +1111,7 @@ main {
 .date-envelope-base,
 .date-envelope-flap {
   position: absolute;
-  display: block;
+  inset: 0;
   width: 100%;
   height: 100%;
   left: 0;
@@ -1121,16 +1119,11 @@ main {
   object-fit: fill;
   pointer-events: none;
 }
-
-.date-envelope-base {
-  z-index: 2;
-}
-
 .date-envelope-flap {
   z-index: 4;
   transform: rotateX(0deg);
-  transform-origin: 50% 0%;
-  transition: transform 1.15s cubic-bezier(.2,.75,.25,1);
+  transform-origin: 50% 35%;
+  transition: transform 1s cubic-bezier(.2,.75,.25,1);
   backface-visibility: visible;
 }
 
