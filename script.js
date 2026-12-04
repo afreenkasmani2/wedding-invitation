@@ -80,9 +80,15 @@ if (doorStage && openDoorsButton) {
 
     doorStage.classList.add("is-opening");
 
-    window.setTimeout(() => {
-      document.body.classList.remove("invitation-locked");
-      document.body.classList.add("invitation-unlocked");
-    }, 5700);
+    // Show the scroll cue as soon as the welcome artwork is revealed.
+window.setTimeout(() => {
+  document.body.classList.add("scroll-cue-visible");
+}, 2800);
+
+// Unlock the rest of the invitation after the doors finish opening.
+window.setTimeout(() => {
+  document.body.classList.remove("invitation-locked");
+  document.body.classList.add("invitation-unlocked");
+}, 5700);
   }, { once: true });
 }
