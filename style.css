@@ -477,7 +477,7 @@ main {
 #opening .opening-backdrop {
   position: absolute;
   inset: 0;
-  z-index: 0;
+  z-index: 2;
   overflow: hidden;
   transition: opacity 2s ease-in-out;
 }
