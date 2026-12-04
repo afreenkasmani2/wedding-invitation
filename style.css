@@ -1546,3 +1546,13 @@ body.invitation-unlocked #opening .scroll-cue {
 body.invitation-unlocked #opening .scroll-cue-arrow {
   animation: scroll-cue-bounce 1.6s ease-in-out .8s infinite;
 }
+/* Scroll cue appears immediately after welcome reveal */
+body.invitation-unlocked #opening .scroll-cue {
+  visibility: visible;
+  opacity: 1;
+  animation: none !important;
+}
+
+body.invitation-unlocked #opening .scroll-cue-arrow {
+  animation: scroll-cue-bounce 1.6s ease-in-out 0s infinite !important;
+}
