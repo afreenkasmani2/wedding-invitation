@@ -1095,142 +1095,7 @@ main {
   height: auto;
 }
 
-.date-envelope {
-  position: absolute;
-  inset: 0;
-  perspective: 1400px;
-  z-index: 3;
-}
-
-.date-envelope-base,
-.date-envelope-flap {
-  position: absolute;
-  height: 100%;
-  width: auto;
-  max-width: none;
-  left: 50%;
-  top: 0;
-  transform: translateX(-50%);
-  transform-origin: 50% 35%;
-  pointer-events: none;
-}
-
-.date-envelope-base {
-  z-index: 2;
-}
-
-.date-envelope-flap {
-  z-index: 4;
-  transition: transform 1.15s cubic-bezier(.2,.75,.25,1);
-  backface-visibility: visible;
-}
-
-.date-envelope.is-open .date-envelope-flap {
-  transform: translateX(-50%) rotateX(-165deg);
-}
-
-.date-tap {
-  position: absolute;
-  z-index: 8;
-  inset: 30% 12% 35%;
-  width: 76%;
-  height: 35%;
-  left: 12%;
-  border: 0;
-  padding: 0;
-  background: transparent;
-  cursor: pointer;
-}
-
-.date-card {
-  position: absolute;
-  z-index: 6;
-  left: 50%;
-  top: 43%;
-  width: min(64%, 420px);
-  min-height: 115px;
-  box-sizing: border-box;
-  padding: 24px 18px;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  gap: 12px;
-  text-align: center;
-  color: #10264b;
-  background: #fffaf0;
-  border: 1px solid #c6a45c;
-  border-radius: 5px;
-  box-shadow: 0 12px 30px rgba(35, 25, 12, .16);
-  transform: translate(-50%, 35px) scale(.94);
-  opacity: 0;
-  pointer-events: none;
-}
-
-.date-card[hidden] {
-  display: none;
-}
-
-.date-card:not([hidden]) {
-  animation: date-card-rise .85s .45s cubic-bezier(.2,.75,.25,1) forwards;
-}
-
-.date-card span {
-  font-size: 11px;
-  letter-spacing: .22em;
-  color: #a17b37;
-}
-
-.date-card strong {
-  font-family: Georgia, serif;
-  font-size: clamp(20px, 3vw, 28px);
-  font-weight: 500;
-}
-
-@keyframes date-card-rise {
-  from {
-    opacity: 0;
-    transform: translate(-50%, 35px) scale(.94);
-  }
-  to {
-    opacity: 1;
-    transform: translate(-50%, 0) scale(1);
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .date-envelope-flap,
-  .date-card {
-    transition: none;
-    animation: none !important;
-  }
-
-  .date-card:not([hidden]) {
-    opacity: 1;
-    transform: translate(-50%, 0);
-  }
-}
-/* DATE REVEAL — corrected layout */
-
-.date-section {
-  position: relative;
-  overflow: hidden;
-  padding: 0;
-}
-
-.date-flat {
-  position: relative;
-  width: 100%;
-  max-width: 100%;
-  margin: 0 auto;
-  line-height: 0;
-}
-
-.date-flat-image {
-  display: block;
-  width: 100%;
-  height: auto;
-}
+/* DATE REVEAL — envelope layout and animation */
 
 .date-envelope {
   position: absolute;
@@ -1248,29 +1113,29 @@ main {
 .date-envelope-base,
 .date-envelope-flap {
   position: absolute;
+  display: block;
   width: 100%;
   height: 100%;
   left: 0;
   top: 0;
-  object-fit: cover;
-  object-position: center 54%;
+  object-fit: fill;
   pointer-events: none;
 }
 
 .date-envelope-base {
-  z-index: 1;
+  z-index: 2;
 }
 
 .date-envelope-flap {
   z-index: 4;
   transform: rotateX(0deg);
   transform-origin: 50% 0%;
-  transition: transform 1s cubic-bezier(.2,.75,.25,1);
+  transition: transform 1.15s cubic-bezier(.2,.75,.25,1);
   backface-visibility: visible;
 }
 
 .date-envelope.is-open .date-envelope-flap {
-  transform: rotateX(-160deg);
+  transform: rotateX(-165deg);
 }
 
 .date-card {
@@ -1282,7 +1147,7 @@ main {
   min-height: 26%;
   box-sizing: border-box;
   padding: .8rem;
-  transform: translate(-50%, 0);
+  transform: translateX(-50%);
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -1318,6 +1183,7 @@ main {
   width: 100%;
   height: 100%;
   border: 0;
+  padding: 0;
   background: transparent;
   cursor: pointer;
 }
@@ -1326,5 +1192,13 @@ main {
   .date-envelope {
     width: 82%;
     top: 68%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .date-envelope-flap,
+  .date-card {
+    transition: none;
+    animation: none !important;
   }
 }
