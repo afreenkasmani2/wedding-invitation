@@ -805,7 +805,7 @@ main {
 .date-envelope-flap {
   z-index: 4;
   transform-origin: 50% 40%;
-  transform: rotateX(0deg);
+  transform-origin: 50% 35%;
   transition: transform 1s cubic-bezier(.2,.75,.25,1);
   backface-visibility: visible;
 }
