@@ -1352,3 +1352,13 @@ main {
     color: #10264b !important;
     text-shadow: none !important;
 }
+
+/* FIX: Hide date until the gold card is tapped */
+#dateCard[hidden] {
+    display: none !important;
+}
+
+/* Show date only after the tap reveals it */
+#dateCard:not([hidden]) {
+    display: flex !important;
+}
