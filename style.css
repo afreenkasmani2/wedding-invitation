@@ -1136,22 +1136,22 @@ main {
   z-index: 3;
   left: 50%;
   top: 42%;
-  width: 48%;
-  min-height: 14%;
+  width: 66%;
+  min-height: 25%;
   box-sizing: border-box;
-  padding: .55rem .8rem;
+  padding: 1.2rem 1rem;
   transform: translateX(-50%);
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  gap: .2rem;
+  gap: .65rem;
   text-align: center;
   color: #10264b;
   background: #fff9ef;
   border: 1px solid #c9a45f;
   border-radius: 6px;
-  box-shadow: 0 8px 20px rgba(30,20,8,.16);
+  box-shadow: 0 8px 24px rgba(30,20,8,.18);
 }
 
 .date-card[hidden] {
@@ -1159,14 +1159,21 @@ main {
 }
 
 .date-card span {
-  font-size: clamp(.55rem, 1.5vw, .8rem);
-  letter-spacing: .15em;
-  color: #9b6d2e;
+  font-family: Georgia, serif;
+  font-size: clamp(.65rem, 1.5vw, .85rem);
+  letter-spacing: .2em;
+  color: #a17a32;
 }
 
 .date-card strong {
-  font-family: Georgia, serif;
-  font-size: clamp(1rem, 3vw, 1.6rem);
+  font-family: "Palatino Linotype", "Book Antiqua", Georgia, serif;
+  font-size: clamp(1.25rem, 3.8vw, 2rem);
+  line-height: 1.25;
+  font-weight: 600;
+  white-space: nowrap;
+  color: #10264b;
+  text-shadow: 0 1px 1px rgba(201,164,95,.35),
+               0 0 10px rgba(201,164,95,.3);
 }
 
 .date-tap {
