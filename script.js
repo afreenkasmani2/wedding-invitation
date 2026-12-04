@@ -3,13 +3,10 @@
 
 const revealButton = document.getElementById("revealDate");
 const dateCard = document.getElementById("dateCard");
-const dateEnvelope = document.getElementById("dateEnvelope");
 
-if (revealButton && dateCard && dateEnvelope) {
+if (revealButton && dateCard) {
   revealButton.addEventListener("click", () => {
-    if (dateEnvelope.classList.contains("is-open")) return;
-
-    dateEnvelope.classList.add("is-open");
+    if (!dateCard.hidden) return;
 
     window.setTimeout(() => {
       dateCard.hidden = false;
@@ -17,7 +14,7 @@ if (revealButton && dateCard && dateEnvelope) {
         "aria-label",
         "Wedding date revealed: 2nd January 2027"
       );
-    }, 850);
+    }, 500);
   }, { once: true });
 }
 
