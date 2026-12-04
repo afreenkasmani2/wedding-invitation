@@ -1282,7 +1282,7 @@ main {
   width: 60%;
   height: 100%;
   left: 50%;
-  top: 125%;
+  top: 120%;
   transform: translate(-50%, -50%);
   background-image: url("assets/navy-tap-icon.webp");
   background-repeat: no-repeat;
