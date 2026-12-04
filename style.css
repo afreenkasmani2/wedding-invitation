@@ -1210,3 +1210,121 @@ main {
     transform: translate(-50%, 0);
   }
 }
+/* DATE REVEAL — corrected layout */
+
+.date-section {
+  position: relative;
+  overflow: hidden;
+  padding: 0;
+}
+
+.date-flat {
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+  margin: 0 auto;
+  line-height: 0;
+}
+
+.date-flat-image {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.date-envelope {
+  position: absolute;
+  z-index: 5;
+  width: min(68%, 560px);
+  aspect-ratio: 1.5 / 1;
+  left: 50%;
+  top: 68%;
+  transform: translate(-50%, -50%);
+  perspective: 1200px;
+  isolation: isolate;
+  overflow: visible;
+}
+
+.date-envelope-base,
+.date-envelope-flap {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  left: 0;
+  top: 0;
+  object-fit: cover;
+  object-position: center 54%;
+  pointer-events: none;
+}
+
+.date-envelope-base {
+  z-index: 1;
+}
+
+.date-envelope-flap {
+  z-index: 4;
+  transform: rotateX(0deg);
+  transform-origin: 50% 0%;
+  transition: transform 1s cubic-bezier(.2,.75,.25,1);
+  backface-visibility: visible;
+}
+
+.date-envelope.is-open .date-envelope-flap {
+  transform: rotateX(-160deg);
+}
+
+.date-card {
+  position: absolute;
+  z-index: 3;
+  left: 50%;
+  top: 42%;
+  width: 58%;
+  min-height: 26%;
+  box-sizing: border-box;
+  padding: .8rem;
+  transform: translate(-50%, 0);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: .35rem;
+  text-align: center;
+  color: #10264b;
+  background: #fff9ef;
+  border: 1px solid #c9a45f;
+  border-radius: 6px;
+  box-shadow: 0 8px 20px rgba(30,20,8,.16);
+}
+
+.date-card[hidden] {
+  display: none;
+}
+
+.date-card span {
+  font-size: clamp(.55rem, 1.5vw, .8rem);
+  letter-spacing: .15em;
+  color: #9b6d2e;
+}
+
+.date-card strong {
+  font-family: Georgia, serif;
+  font-size: clamp(1rem, 3vw, 1.6rem);
+}
+
+.date-tap {
+  position: absolute;
+  z-index: 8;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+@media (max-width: 600px) {
+  .date-envelope {
+    width: 82%;
+    top: 68%;
+  }
+}
