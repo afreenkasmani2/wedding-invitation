@@ -10,35 +10,15 @@ if (revealButton && dateCard && dateText) {
     if (!dateCard.hidden) return;
 
     revealButton.classList.add("revealed");
-    revealButton.setAttribute(
-      "aria-label",
-      "Wedding date revealed: 2nd January 2027"
-    );
+    revealButton.disabled = true;
 
     window.setTimeout(() => {
       dateCard.hidden = false;
-
-      const fullDate = "2nd January 2027";
-      dateText.textContent = "";
-      dateText.style.width = "0";
-      dateText.style.overflow = "hidden";
-      dateText.style.whiteSpace = "nowrap";
-
-      let index = 0;
-      const typing = window.setInterval(() => {
-        dateText.textContent += fullDate[index];
-        index++;
-
-        if (index >= fullDate.length) {
-          window.clearInterval(typing);
-          dateText.style.width = "auto";
-          dateText.style.overflow = "visible";
-        }
-      }, 75);
-    }, 350);
+      dateText.textContent = "2nd January 2027";
+      dateCard.classList.add("date-visible");
+    }, 400);
   }, { once: true });
 }
-
 
 
 const doorStage = document.getElementById("doorStage");
