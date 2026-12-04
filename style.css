@@ -1300,3 +1300,13 @@ main {
   animation: none !important;
   transform: none !important;
 }
+/* FINAL FIX — centre wedding date inside gold card */
+.date-envelope .date-card {
+    position: absolute !important;
+    left: 27% !important;
+    top: 56.5% !important;
+    width: 46% !important;
+    height: 13% !important;
+    transform: none !important;
+    margin: 0 !important;
+}
