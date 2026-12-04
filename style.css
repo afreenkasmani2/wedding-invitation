@@ -1444,7 +1444,7 @@ body {
   flex-direction: column;
   align-items: center;
   gap: 5px;
-  color: #fff4df;
+  color: #A9D9FF;
   font-family: Georgia, serif;
   font-size: 14px;
   letter-spacing: 0.16em;
@@ -1489,4 +1489,41 @@ body.invitation-unlocked #opening .scroll-cue-arrow {
   50% {
     transform: translateY(7px);
   }
+}
+/* Blue and purple floral shower */
+.petal,
+.flower {
+  position: absolute;
+  top: -8%;
+  left: var(--left);
+  width: var(--size);
+  height: calc(var(--size) * 1.38);
+  opacity: 0;
+  background: linear-gradient(
+    145deg,
+    var(--petal-light) 0%,
+    var(--petal-dark) 100%
+  );
+  box-shadow: 0 2px 7px rgba(55, 65, 120, 0.2);
+  filter: drop-shadow(0 1px 2px rgba(30, 40, 90, 0.16));
+}
+
+.petal {
+  border-radius: 85% 10% 85% 10%;
+}
+
+.flower {
+  height: var(--size);
+  border-radius: 50%;
+  background:
+    radial-gradient(circle at center, #FFF2C9 0 13%, transparent 15%),
+    radial-gradient(ellipse at 50% 12%, var(--petal-light) 0 25%, transparent 27%),
+    radial-gradient(ellipse at 88% 50%, var(--petal-light) 0 25%, transparent 27%),
+    radial-gradient(ellipse at 50% 88%, var(--petal-light) 0 25%, transparent 27%),
+    radial-gradient(ellipse at 12% 50%, var(--petal-light) 0 25%, transparent 27%);
+}
+
+.door-stage.is-opening .petal,
+.door-stage.is-opening .flower {
+  animation: petal-drift var(--duration) var(--delay) ease-in infinite;
 }
