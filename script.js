@@ -27,17 +27,34 @@ const petalLayer = document.getElementById("petalLayer");
 // Add a restrained shower of ivory and champagne-blush petals over the welcome artwork.
 if (petalLayer && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
   const petalCount = 84;
+
+  const flowerColors = [
+    ["#D9EEFF", "#78B8EA"], // blue
+    ["#E8D9FF", "#A887E8"], // purple
+    ["#BBDFFF", "#659BD8"], // deeper blue
+    ["#F0E5FF", "#B99AE8"]  // soft lilac
+  ];
+
   for (let i = 0; i < petalCount; i++) {
-    const petal = document.createElement("span");
-    petal.className = "petal";
-    const petalColors = [
-  ["#A9D9FF", "#398BD4"], // sky blue
-  ["#FFC18A", "#E87532"], // orange
-  ["#FFB6D0", "#E45B91"], // pink
-  ["#B9E6B0", "#55A66A"], // green
-  ["#FFF0A0", "#E5BB35"], // yellow
-  ["#D8B8FF", "#9561CF"]  // purple
-];
+    const isFlower = i % 5 === 0;
+    const flower = document.createElement("span");
+
+    flower.className = isFlower ? "flower" : "petal";
+
+    const color = flowerColors[i % flowerColors.length];
+
+    flower.style.setProperty("--petal-light", color[0]);
+    flower.style.setProperty("--petal-dark", color[1]);
+    flower.style.setProperty("--left", `${(i * 37 + 8) % 100}%`);
+    flower.style.setProperty("--size", `${isFlower ? 17 + (i % 3) * 5 : 9 + (i % 5) * 3}px`);
+    flower.style.setProperty("--duration", `${5.8 + (i % 5) * 1.15}s`);
+    flower.style.setProperty("--delay", `${(i % 9) * 0.42}s`);
+    flower.style.setProperty("--turn", `${i * 31}deg`);
+    flower.style.setProperty("--drift", `${((i % 2) ? 1 : -1) * (24 + (i % 5) * 12)}px`);
+
+    petalLayer.appendChild(flower);
+  }
+}
 
 const color = petalColors[i % petalColors.length];
 petal.style.setProperty("--petal-light", color[0]);
