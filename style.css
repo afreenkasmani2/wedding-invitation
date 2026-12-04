@@ -1224,6 +1224,7 @@ main {
   width: 100%;
   height: auto;
   max-width: none;
+  filter: sepia(5%);
 }
 
 /* Remove the old envelope layout */
