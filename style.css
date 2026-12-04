@@ -1222,9 +1222,9 @@ main {
 /* Invisible clickable area over the gold rectangle */
 .date-tap {
   position: absolute;
-  left: 26%;
-  top: 54%;
-  width: 48%;
+  left: 27%;
+  top: 52%;
+  width: 46%;
   height: 13%;
   z-index: 8;
   border: 0;
@@ -1236,9 +1236,9 @@ main {
 /* FINAL DATE REVEAL DESIGN */
 .date-card {
   position: absolute;
-  left: 26%;
-  top: 54%;
-  width: 48%;
+  left: 27%;
+  top: 52%;
+  width: 46%;
   height: 13%;
   min-height: 0;
   margin: 0;
@@ -1279,8 +1279,8 @@ main {
 .date-tap::before {
   content: "";
   position: absolute;
-  width: 25%;
-  height: 65%;
+  width: 60%;
+  height: 100%;
   left: 50%;
   top: 50%;
   transform: translate(-50%, -50%);
@@ -1294,4 +1294,9 @@ main {
 
 .date-tap.revealed::before {
   opacity: 0;
+}
+/* Prevent old animations from moving the date card */
+.date-card:not([hidden]) {
+  animation: none !important;
+  transform: none !important;
 }
