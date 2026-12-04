@@ -1310,3 +1310,45 @@ main {
     transform: none !important;
     margin: 0 !important;
 }
+
+/* FINAL WEDDING DATE — POSITION AND FONT */
+
+#dateCard {
+    position: absolute !important;
+    left: 27% !important;
+    top: 60.5% !important;
+    width: 46% !important;
+    height: 14% !important;
+
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    align-items: center !important;
+
+    padding: 0 !important;
+    margin: 0 !important;
+    gap: 0.1rem !important;
+
+    transform: none !important;
+    animation: none !important;
+    text-align: center !important;
+    box-sizing: border-box !important;
+}
+
+/* Small heading */
+#dateCard span {
+    font-family: Georgia, serif !important;
+    font-size: clamp(0.55rem, 1.4vw, 0.8rem) !important;
+    letter-spacing: 0.15em !important;
+}
+
+/* Large flowing cursive date */
+#dateCard strong {
+    font-family: "Great Vibes", cursive !important;
+    font-size: clamp(2rem, 5.5vw, 3.2rem) !important;
+    font-weight: 400 !important;
+    font-style: normal !important;
+    line-height: 1.2 !important;
+    white-space: nowrap !important;
+    color: #10264b !important;
+}
