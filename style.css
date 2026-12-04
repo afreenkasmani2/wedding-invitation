@@ -1567,10 +1567,10 @@ body.scroll-cue-visible #opening .scroll-cue-arrow {
 }
 /* Precisely centre the scroll cue */
 #opening .scroll-cue {
-  left: 0 !important;
-  right: 0 !important;
-  width: 100% !important;
+  left: 50% !important;
+  right: auto !important;
+  width: max-content !important;
+  transform: translateX(-50%) !important;
   align-items: center;
   text-align: center;
-  transform: none !important;
 }
