@@ -1607,3 +1607,26 @@ body.scroll-cue-visible #opening .scroll-cue-arrow {
     object-fit: cover;
   }
 }
+/* Gentle pulsing glow to invite a tap on the seal */
+#opening .seal-glitter {
+  transform-origin: center center;
+  animation: seal-glitter-pulse 1.8s ease-in-out infinite;
+}
+
+@keyframes seal-glitter-pulse {
+  0%, 100% {
+    transform: scale(1);
+    filter: brightness(1);
+  }
+
+  50% {
+    transform: scale(1.035);
+    filter: brightness(1.18)
+      drop-shadow(0 0 9px rgba(255, 220, 150, 0.65));
+  }
+}
+
+/* Stop pulsing when the doors begin opening */
+#opening .door-stage.is-opening .seal-glitter {
+  animation: none;
+}
