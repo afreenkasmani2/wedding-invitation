@@ -1574,3 +1574,36 @@ body.scroll-cue-visible #opening .scroll-cue-arrow {
   align-items: center;
   text-align: center;
 }
+/* Make every invitation page fill one phone screen */
+@media (max-width: 600px) {
+
+  .art-section:not(.opening) {
+    width: 100%;
+    height: 100vh;
+    height: 100dvh;
+    min-height: 100vh;
+    min-height: 100dvh;
+    overflow: hidden;
+  }
+
+  .art-section:not(.opening) > img {
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    object-fit: cover;
+    object-position: center;
+  }
+
+  /* Date page */
+  .date-section .date-flat {
+    width: 100%;
+    height: 100%;
+    max-width: none;
+  }
+
+  .date-section .date-flat-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+}
