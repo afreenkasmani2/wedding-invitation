@@ -81,7 +81,7 @@ body.invitation-unlocked .site-top { display:flex; }
 .image-action:focus-visible { outline:3px solid var(--gold); outline-offset:3px; }
 .date-action { left:15%; right:15%; top:48%; height:30%; border-radius:18px; }
 .date-card { position:absolute; z-index:2; left:50%; top:57%; transform:translate(-50%,-50%); width:min(72%,430px); padding:clamp(1rem,3vw,2rem); display:flex; flex-direction:column; gap:.55rem; align-items:center; text-align:center; color:var(--navy); background:rgba(255,248,237,.97); border:2px solid var(--gold); border-radius:8px; box-shadow:0 12px 36px rgba(30,20,8,.28); }
-.date-card span { font-size:clamp(.65rem,1.7vw,.9rem); letter-spacing:.2em; color:#9b6d2e; }
+.date-card span { font-size:clamp(.65rem,1.7vw,.9rem); letter-spacing:.2em; color:#68451f; }
 .date-card strong { font-size:clamp(1.2rem,4vw,2rem); font-weight:500; }
 .date-card[hidden] { display:none; }
 .nikah-map { left:18%; right:18%; top:69%; height:7%; border-radius:30px; }
