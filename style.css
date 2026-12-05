@@ -1662,4 +1662,111 @@ body.scroll-cue-visible #opening .scroll-cue-arrow {
   }
 
 }
+/* =====================================
+   AFREEN WITH IRFAN — GOLDEN LIGHT
+   ===================================== */
 
+#invitation {
+  position: relative;
+  overflow: hidden;
+}
+
+#invitation > img {
+  position: relative;
+  z-index: 1;
+}
+
+/* Warm, flowing champagne light */
+#invitation::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  background:
+    linear-gradient(
+      115deg,
+      transparent 20%,
+      rgba(255, 218, 155, 0.04) 34%,
+      rgba(255, 225, 175, 0.38) 47%,
+      rgba(255, 239, 207, 0.18) 52%,
+      rgba(255, 213, 145, 0.05) 62%,
+      transparent 78%
+    );
+  background-size: 220% 100%;
+  mix-blend-mode: soft-light;
+  animation: invitation-golden-glow 8s ease-in-out infinite;
+}
+
+@keyframes invitation-golden-glow {
+  0% {
+    background-position: 130% 0;
+  }
+  100% {
+    background-position: -110% 0;
+  }
+}
+
+/* Gently drifting golden glimmers */
+#invitation::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  pointer-events: none;
+  background-image:
+    radial-gradient(circle, rgba(255, 224, 164, .95) 0 1.5px, transparent 3px),
+    radial-gradient(circle, rgba(255, 240, 205, .9) 0 1px, transparent 2.5px),
+    radial-gradient(circle, rgba(231, 185, 104, .8) 0 1.5px, transparent 3px),
+    radial-gradient(circle, rgba(255, 226, 174, .85) 0 1px, transparent 2.5px),
+    radial-gradient(circle, rgba(255, 239, 205, .8) 0 1.5px, transparent 3px);
+
+  background-size:
+    173px 197px,
+    211px 163px,
+    239px 221px,
+    157px 187px,
+    193px 251px;
+
+  background-position:
+    15px 25px,
+    80px 110px,
+    130px 45px,
+    40px 160px,
+    170px 70px;
+
+  animation: invitation-glimmers 12s linear infinite;
+  opacity: .7;
+  mix-blend-mode: screen;
+}
+
+@keyframes invitation-glimmers {
+  0% {
+    background-position:
+      15px 25px,
+      80px 110px,
+      130px 45px,
+      40px 160px,
+      170px 70px;
+    opacity: .35;
+  }
+  50% {
+    opacity: .85;
+  }
+  100% {
+    background-position:
+      65px -35px,
+      20px 50px,
+      190px -25px,
+      90px 100px,
+      110px 10px;
+    opacity: .35;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #invitation::before,
+  #invitation::after {
+    animation: none;
+  }
+}
