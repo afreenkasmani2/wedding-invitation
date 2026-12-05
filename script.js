@@ -26,7 +26,7 @@ if (
   petalLayer &&
   !window.matchMedia("(prefers-reduced-motion: reduce)").matches
 ) {
-  const petalCount = 84;
+  const petalCount = 42;
 
   const flowerColors = [
     ["#D9EEFF", "#78B8EA"],
