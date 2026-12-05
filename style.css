@@ -1630,3 +1630,35 @@ body.scroll-cue-visible #opening .scroll-cue-arrow {
 #opening .door-stage.is-opening .seal-glitter {
   animation: none;
 }
+/* DESKTOP ONLY — keep every invitation page the same width */
+@media (min-width: 601px) {
+
+  .art-section {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+
+  .art-section > img {
+    width: 100%;
+    max-width: 820px;
+    height: auto;
+    object-fit: contain;
+  }
+
+  #opening {
+    height: auto;
+    min-height: 0;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+  }
+
+  #opening .door-stage {
+    width: min(100%, 820px);
+    height: auto;
+    aspect-ratio: 941 / 1672;
+    flex: none;
+  }
+
+}
