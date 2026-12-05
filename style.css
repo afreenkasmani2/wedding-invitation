@@ -1733,3 +1733,6 @@ body.scroll-cue-visible #opening .scroll-cue-arrow {
     opacity: .2;
   }
 }
+#invitation {
+  outline: 4px solid red !important;
+}
