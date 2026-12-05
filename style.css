@@ -1662,36 +1662,3 @@ body.scroll-cue-visible #opening .scroll-cue-arrow {
   }
 
 }
-/* DESKTOP — soften joins between invitation pages */
-@media (min-width: 601px) {
-
-  .art-section:not(#opening)::before,
-  .art-section:not(#opening)::after {
-    content: "";
-    position: absolute;
-    left: 0;
-    right: 0;
-    height: 55px;
-    z-index: 20;
-    pointer-events: none;
-  }
-
-  .art-section:not(#opening)::before {
-    top: 0;
-    background: linear-gradient(
-      to bottom,
-      #f7eee1 0%,
-      rgba(247, 238, 225, 0) 100%
-    );
-  }
-
-  .art-section:not(#opening)::after {
-    bottom: 0;
-    background: linear-gradient(
-      to top,
-      #f7eee1 0%,
-      rgba(247, 238, 225, 0) 100%
-    );
-  }
-
-}
