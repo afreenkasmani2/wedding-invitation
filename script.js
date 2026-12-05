@@ -89,6 +89,6 @@ window.setTimeout(() => {
 window.setTimeout(() => {
   document.body.classList.remove("invitation-locked");
   document.body.classList.add("invitation-unlocked");
-}, 5700);
+}, 2800);
   }, { once: true });
 }
